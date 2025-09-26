@@ -1,6 +1,6 @@
 ### How do you add blog pages?
 
-go to [se-blog-sources](https://github.com/Carter907/se-blog-sources.git) and add mdx files following this format:
+Go to [se-blog-sources](https://github.com/Carter907/se-blog-sources.git) and add mdx files following this format:
 
 ```
 ---
